@@ -75,6 +75,7 @@ Awesome software projects sub-categorized by focus.
 
 - ![Awesome](media/icon/awesome.png) [Quantarctica](https://www.npolar.no/quantarctica/) – User-configurable [QGIS](#platforms) basemap for Antarctica with high-quality, peer-reviewed, free and open Antarctic scientific data
 - [US Water Quality by ZIP Code](https://github.com/artakulov/us-water-quality-data) – Drinking water quality data for 6,300+ US ZIP codes derived from EPA records, with an open API at api.zipcheckup.com. CC BY 4.0.
+- [US Private Well-Water Testing Programs & Certified Labs](https://github.com/founden-bot/us-well-water-testing-labs) - Open CSV/JSON dataset of private well-water testing programs across all 50 US states + DC and 584 state-certified drinking-water labs across 16 states (23.5M well residents), archived on Zenodo (DOI 10.5281/zenodo.25785522). CC BY 4.0.
 
 | ▲ [Top](#awesome-open-hydrology) |
 
